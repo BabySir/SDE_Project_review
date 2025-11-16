@@ -1,6 +1,6 @@
 # Multi-Agent Banking Pipeline with Fraud Detection
 
-A production-ready multi-agent system for banking transaction fraud detection using the Model Context Protocol (MCP).
+A production-ready multi-agent system for banking transaction fraud detection using the Model Context Protocol (MCP) with fault tolereance.
 
 ## Features
 
